@@ -4,7 +4,7 @@ Projekt realizowany w ramach przedmiotu **Uczenie maszynowe**.
 
 * **Temat projektu:** Nr 4 — Szacowanie cen mieszkań (zadanie regresji)
 * **Autorzy:**
-  * Franciszek Niemyński (nr albumu: 90145)
+  * Franciszek Niemyński 
 
 ---
 
